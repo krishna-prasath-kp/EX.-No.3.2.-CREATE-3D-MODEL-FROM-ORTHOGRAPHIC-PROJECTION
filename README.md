@@ -23,20 +23,23 @@ To create a 3D model from the given orthographic projection.
 4. Choose **Extrude** and select the outer arc profile, excluding the rectangle. Set the distance to 150 mm and the direction to **Symmetric**, then confirm.
 5. Choose **Extrude** again and set the operation to **Cut**. Select the central 120 mm × 60 mm rectangle, set the extent to **Through All**, and confirm the cut through the 150 mm thick body.
 
-<img width="691" height="562" alt="image" src="https://github.com/user-attachments/assets/06b25a7c-c633-4e23-9949-d4f465ffa5fe" />
+<img width="357" height="471" alt="image" src="https://github.com/user-attachments/assets/5936a29b-a42d-426d-87af-2db60ec2eb9b" />
+
 
 6. Switch to the Top view (XZ Plane) and start a new sketch. Draw a horizontal centreline through the origin.
 7. Mark points 150 mm to the left and right of the centre. At each point, draw a Ø40 mm circle and a concentric circle with a 60 mm radius.
 8. Connect the outer circles with lines along their top and bottom edges to form a slot-shaped outline. Trim the extra segments, then finish the sketch.
 
 
-<img width="685" height="787" alt="image" src="https://github.com/user-attachments/assets/ee510dcd-c3fb-4543-acae-323d4b8c1121" />
+<img width="691" height="562" alt="image" src="https://github.com/user-attachments/assets/06b25a7c-c633-4e23-9949-d4f465ffa5fe" />
+
 
 
 9. Choose **Extrude** and select the slot-shaped region, leaving the Ø40 mm holes open. Set the distance to 30 mm, choose **Join**, and confirm to create the base tabs.
 
+<img width="685" height="787" alt="image" src="https://github.com/user-attachments/assets/ee510dcd-c3fb-4543-acae-323d4b8c1121" />
 
-<img width="722" height="501" alt="image" src="https://github.com/user-attachments/assets/25995210-1411-4131-9bd3-a928bfb2ccfa" />
+
 
 
 10. Start a sketch on the arch’s top face or the Top view (XZ Plane). Draw a centred Ø20 mm circle with the **Center Diameter Circle** tool, then finish the sketch.
@@ -46,16 +49,16 @@ To create a 3D model from the given orthographic projection.
 
 ## **INPUT**
 
+<img width="722" height="501" alt="image" src="https://github.com/user-attachments/assets/25995210-1411-4131-9bd3-a928bfb2ccfa" />
 
-<img width="690" height="462" alt="image" src="https://github.com/user-attachments/assets/8daaab11-adb2-4f06-8a8a-722d6fbc49eb" />
 
 
 ## **OUTPUT**
 
-
+<img width="690" height="462" alt="image" src="https://github.com/user-attachments/assets/8daaab11-adb2-4f06-8a8a-722d6fbc49eb" />
 <img width="688" height="513" alt="image" src="https://github.com/user-attachments/assets/60aeb5f2-18c6-4977-b488-1e5a99e0a985" />
 
-![Uploading image.png…]()
+
 
 
 
